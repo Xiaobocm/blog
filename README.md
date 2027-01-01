@@ -13,7 +13,7 @@ A quiet, bilingual personal site for **Jason Xi (Xiaobocm)**.
 
 Personal motto: **一跃苍穹 破晓而生** — *Leap to sky, born of dawn.*
 
-The blog currently has eight published notes. `content/posts.json` drives the index and the home-page preview; see [DEVELOPMENT.md](DEVELOPMENT.md).
+The blog currently has nine published notes. `content/posts.json` drives the index and the home-page preview; see [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Pages
 

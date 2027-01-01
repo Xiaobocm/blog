@@ -4,7 +4,7 @@
    so the HTML is never served from a stale cache.
    ========================================================================== */
 
-const BUILD = "2027.01.01.6";
+const BUILD = "2027.01.01.7";
 const CACHE = `xb-offline-${BUILD}`;
 const OFFLINE_EN = new URL("offline.html", self.registration.scope).href;
 const OFFLINE_ZH = new URL("zh/offline.html", self.registration.scope).href;

@@ -57,6 +57,20 @@
       "draft": false
     },
     {
+      "slug": "before-the-first-monthly-exam",
+      "date": "2026-09-07",
+      "category": "daily",
+      "title": {
+        "en": "The Night Before the First Monthly Exam",
+        "zh-Hans": "开学考前一晚"
+      },
+      "subtitle": {
+        "en": "A short note before the first monthly exam of Grade 9.",
+        "zh-Hans": "九年级第一次月考前的一则短记。"
+      },
+      "draft": false
+    },
+    {
       "slug": "the-energy-ledger-at-fourteen",
       "date": "2026-04-06",
       "category": "daily",

@@ -5,7 +5,7 @@
   <link>https://www.xiaobocm.com/blog/</link>
   <description>Notes on models, machines, and the places in between.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 01 Jan 2027 23:11:01 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 23:12:50 +0800</lastBuildDate>
   <atom:link href="https://www.xiaobocm.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Seventy Days, a Third Rebuild</title>
@@ -77,6 +77,14 @@
     <guid isPermaLink="true">https://www.xiaobocm.com/blog/before-the-first-monthly-exam/</guid>
     <pubDate>Mon, 07 Sep 2026 09:00:00 +0800</pubDate>
     <description>A short note before the first monthly exam of Grade 9.</description>
+    <category>Daily</category>
+  </item>
+  <item>
+    <title>A Flag, a Tablet, and Room to Grow</title>
+    <link>https://www.xiaobocm.com/blog/a-flag-a-tablet-and-room-to-grow/</link>
+    <guid isPermaLink="true">https://www.xiaobocm.com/blog/a-flag-a-tablet-and-room-to-grow/</guid>
+    <pubDate>Sat, 12 Sep 2026 09:00:00 +0800</pubDate>
+    <description>The first monthly exam of Grade 9: progress, a class rank of 15, and a new tablet.</description>
     <category>Daily</category>
   </item>
 </channel>

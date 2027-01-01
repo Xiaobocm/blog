@@ -57,6 +57,20 @@
       "draft": false
     },
     {
+      "slug": "a-flag-a-tablet-and-room-to-grow",
+      "date": "2026-09-12",
+      "category": "daily",
+      "title": {
+        "en": "A Flag, a Tablet, and Room to Grow",
+        "zh-Hans": "班排十五，和一台平板"
+      },
+      "subtitle": {
+        "en": "The first monthly exam of Grade 9: progress, a class rank of 15, and a new tablet.",
+        "zh-Hans": "初三第一次月考：有进步，班排 15，还有一台新平板。"
+      },
+      "draft": false
+    },
+    {
       "slug": "before-the-first-monthly-exam",
       "date": "2026-09-07",
       "category": "daily",

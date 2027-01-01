@@ -1,8 +1,9 @@
 /* ==========================================================================
-   Blog index — a small list, four quiet categories.
+   Blog index — a small list, five quiet categories.
    ========================================================================== */
 
 :root {
+  --agent-bg: rgba(47, 143, 126, 0.06);
   --models-bg: rgba(47, 127, 168, 0.06);
   --building-bg: rgba(108, 92, 160, 0.06);
   --daily-bg: rgba(176, 122, 63, 0.07);
@@ -11,6 +12,7 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
+    --agent-bg: rgba(47, 143, 126, 0.22);
     --models-bg: rgba(47, 127, 168, 0.2);
     --building-bg: rgba(108, 92, 160, 0.24);
     --daily-bg: rgba(176, 122, 63, 0.22);
@@ -106,6 +108,11 @@
   transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
+.legend-color.agent {
+  border-color: rgba(47, 143, 126, 0.45);
+  background: rgba(47, 143, 126, 0.3);
+}
+
 .legend-color.models {
   border-color: rgba(47, 127, 168, 0.45);
   background: rgba(47, 127, 168, 0.3);
@@ -182,6 +189,11 @@
   font-size: 1rem;
   font-weight: 400;
   transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.blog-entry.agent .blog-title {
+  margin-left: 2rem;
+  background: var(--agent-bg);
 }
 
 .blog-entry.models .blog-title {
@@ -334,6 +346,7 @@
   }
 
   .blog-title,
+  .blog-entry.agent .blog-title,
   .blog-entry.models .blog-title,
   .blog-entry.building .blog-title,
   .blog-entry.daily .blog-title,

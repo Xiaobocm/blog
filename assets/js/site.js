@@ -209,7 +209,7 @@
     blogList.replaceChildren();
 
     for (const post of posts) {
-      const category = ["models", "building", "daily", "other"].includes(post.category)
+      const category = ["agent", "models", "building", "daily", "other"].includes(post.category)
         ? post.category
         : "other";
       const link = document.createElement("a");

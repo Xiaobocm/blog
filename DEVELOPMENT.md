@@ -74,7 +74,7 @@ One entry:
 | --- | --- | --- |
 | `slug` | yes | Directory name under `blog/` and `zh/blog/`. Lowercase letters, numbers, hyphens. |
 | `date` | yes | ISO `YYYY-MM-DD`. Used for sorting and display. |
-| `category` | yes | `models`, `building`, `daily`, or `other`. |
+| `category` | yes | `agent`, `models`, `building`, `daily`, or `other`. |
 | `title.en` / `title.zh-Hans` | yes | Display title for each language. |
 | `subtitle.en` / `subtitle.zh-Hans` | yes | Hover-preview text for each language. |
 | `draft` | no | `true` hides the note from the index and home page. Default `false`. |
@@ -228,6 +228,7 @@ The version bump updates `data-build` and `?v=` in every HTML file, `build.json`
 
 | Key | English | Chinese | Accent |
 | --- | --- | --- | --- |
+| `agent` | Agent | Agent | teal |
 | `models` | Models | 模型 | blue |
 | `building` | Building | 建造 | violet |
 | `daily` | Daily | 日常 | amber |

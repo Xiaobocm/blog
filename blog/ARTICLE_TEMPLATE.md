@@ -11,7 +11,7 @@ The blog index and the home-page “Selected notes” are generated from `conten
 ```yaml
 slug: your-slug                  # lowercase letters, numbers, hyphens
 date: 2026-11-15                 # YYYY-MM-DD
-category: building               # models | building | daily | other
+category: building               # agent | models | building | daily | other
 title_en: Your English title
 title_zh: 你的中文标题
 subtitle_en: One line for the index hover preview.
@@ -155,6 +155,7 @@ Put alt text on images and captions in a following `<p class="caption">` if need
 
 | Key | English | Chinese |
 | --- | --- | --- |
+| `agent` | Agent | Agent |
 | `models` | Models | 模型 |
 | `building` | Building | 建造 |
 | `daily` | Daily | 日常 |

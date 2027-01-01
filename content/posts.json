@@ -59,7 +59,7 @@
     {
       "slug": "agent-assisted-surveys",
       "date": "2026-10-11",
-      "category": "models",
+      "category": "agent",
       "title": {
         "en": "Using an Agent to Complete a Survey Platform: A Beginner's Guide",
         "zh-Hans": "用 Agent 辅助完成问卷：新手实战指南"
@@ -73,7 +73,7 @@
     {
       "slug": "workbuddy-for-beginners",
       "date": "2026-10-11",
-      "category": "models",
+      "category": "agent",
       "title": {
         "en": "WorkBuddy for Absolute Beginners: No Code, No API, Just Ask",
         "zh-Hans": "WorkBuddy 零基础上手指南：不写代码、不配 API，一句话让 AI 替你干活"

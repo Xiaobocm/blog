@@ -5,7 +5,7 @@
   <link>https://www.xiaobocm.com/zh/blog/</link>
   <description>关于模型、机器，以及两者之间那些地方的笔记。</description>
   <language>zh-Hans</language>
-  <lastBuildDate>Fri, 01 Jan 2027 22:59:58 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 23:03:24 +0800</lastBuildDate>
   <atom:link href="https://www.xiaobocm.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>时隔七十天，第三次重构</title>
@@ -45,6 +45,14 @@
     <guid isPermaLink="true">https://www.xiaobocm.com/zh/blog/roots-across-the-sea/</guid>
     <pubDate>Mon, 30 Mar 2026 09:00:00 +0800</pubDate>
     <description>与 Robin 叔叔的一顿晚饭，一个跨越百年的家族故事，以及第二天早上我下的决心。</description>
+    <category>日常</category>
+  </item>
+  <item>
+    <title>把日子存在哪里</title>
+    <link>https://www.xiaobocm.com/zh/blog/a-place-to-keep-the-days/</link>
+    <guid isPermaLink="true">https://www.xiaobocm.com/zh/blog/a-place-to-keep-the-days/</guid>
+    <pubDate>Tue, 31 Mar 2026 09:00:00 +0800</pubDate>
+    <description>一场数学测验、一台在香港的服务器，以及把日记留下来的几个理由。</description>
     <category>日常</category>
   </item>
 </channel>

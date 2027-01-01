@@ -57,6 +57,20 @@
       "draft": false
     },
     {
+      "slug": "a-place-to-keep-the-days",
+      "date": "2026-03-31",
+      "category": "daily",
+      "title": {
+        "en": "A Place to Keep the Days",
+        "zh-Hans": "把日子存在哪里"
+      },
+      "subtitle": {
+        "en": "A math test, a server in Hong Kong, and the small habit of keeping a diary.",
+        "zh-Hans": "一场数学测验、一台在香港的服务器，以及把日记留下来的几个理由。"
+      },
+      "draft": false
+    },
+    {
       "slug": "roots-across-the-sea",
       "date": "2026-03-30",
       "category": "daily",

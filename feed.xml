@@ -5,7 +5,7 @@
   <link>https://www.xiaobocm.com/blog/</link>
   <description>Notes on models, machines, and the places in between.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 01 Jan 2027 23:06:46 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 23:09:03 +0800</lastBuildDate>
   <atom:link href="https://www.xiaobocm.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Seventy Days, a Third Rebuild</title>
@@ -61,6 +61,14 @@
     <guid isPermaLink="true">https://www.xiaobocm.com/blog/speed-stability-and-priority/</guid>
     <pubDate>Wed, 01 Apr 2026 09:00:00 +0800</pubDate>
     <description>A math paper, a few lost marks, and a plan for the next exam.</description>
+    <category>Daily</category>
+  </item>
+  <item>
+    <title>The Energy Ledger at Fourteen</title>
+    <link>https://www.xiaobocm.com/blog/the-energy-ledger-at-fourteen/</link>
+    <guid isPermaLink="true">https://www.xiaobocm.com/blog/the-energy-ledger-at-fourteen/</guid>
+    <pubDate>Mon, 06 Apr 2026 09:00:00 +0800</pubDate>
+    <description>A video, a lyric, and a ledger of energy at fourteen.</description>
     <category>Daily</category>
   </item>
 </channel>

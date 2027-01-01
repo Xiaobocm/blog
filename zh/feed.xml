@@ -5,7 +5,7 @@
   <link>https://www.xiaobocm.com/zh/blog/</link>
   <description>关于模型、机器，以及两者之间那些地方的笔记。</description>
   <language>zh-Hans</language>
-  <lastBuildDate>Fri, 01 Jan 2027 23:06:46 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 23:09:03 +0800</lastBuildDate>
   <atom:link href="https://www.xiaobocm.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>时隔七十天，第三次重构</title>
@@ -61,6 +61,14 @@
     <guid isPermaLink="true">https://www.xiaobocm.com/zh/blog/speed-stability-and-priority/</guid>
     <pubDate>Wed, 01 Apr 2026 09:00:00 +0800</pubDate>
     <description>一张数学试卷、几个丢掉的分数，以及下一场考试的调整计划。</description>
+    <category>日常</category>
+  </item>
+  <item>
+    <title>十四岁的精力账本</title>
+    <link>https://www.xiaobocm.com/zh/blog/the-energy-ledger-at-fourteen/</link>
+    <guid isPermaLink="true">https://www.xiaobocm.com/zh/blog/the-energy-ledger-at-fourteen/</guid>
+    <pubDate>Mon, 06 Apr 2026 09:00:00 +0800</pubDate>
+    <description>一个视频、一句歌词，以及十四岁的精力账本。</description>
     <category>日常</category>
   </item>
 </channel>

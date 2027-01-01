@@ -57,6 +57,20 @@
       "draft": false
     },
     {
+      "slug": "the-energy-ledger-at-fourteen",
+      "date": "2026-04-06",
+      "category": "daily",
+      "title": {
+        "en": "The Energy Ledger at Fourteen",
+        "zh-Hans": "十四岁的精力账本"
+      },
+      "subtitle": {
+        "en": "A video, a lyric, and a ledger of energy at fourteen.",
+        "zh-Hans": "一个视频、一句歌词，以及十四岁的精力账本。"
+      },
+      "draft": false
+    },
+    {
       "slug": "speed-stability-and-priority",
       "date": "2026-04-01",
       "category": "daily",

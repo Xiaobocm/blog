@@ -1,5 +1,5 @@
 {
-  "version": "2027.01.01.4",
-  "builtAt": "2027-01-01T23:03:24+08:00",
+  "version": "2027.01.01.5",
+  "builtAt": "2027-01-01T23:06:46+08:00",
   "note": "Use python tools/bump-version.py <version> when deploying."
 }

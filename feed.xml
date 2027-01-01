@@ -5,7 +5,7 @@
   <link>https://www.xiaobocm.com/blog/</link>
   <description>Notes on models, machines, and the places in between.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 01 Jan 2027 23:03:24 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 23:06:46 +0800</lastBuildDate>
   <atom:link href="https://www.xiaobocm.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Seventy Days, a Third Rebuild</title>
@@ -53,6 +53,14 @@
     <guid isPermaLink="true">https://www.xiaobocm.com/blog/a-place-to-keep-the-days/</guid>
     <pubDate>Tue, 31 Mar 2026 09:00:00 +0800</pubDate>
     <description>A math test, a server in Hong Kong, and the small habit of keeping a diary.</description>
+    <category>Daily</category>
+  </item>
+  <item>
+    <title>Speed, Stability, and Priority</title>
+    <link>https://www.xiaobocm.com/blog/speed-stability-and-priority/</link>
+    <guid isPermaLink="true">https://www.xiaobocm.com/blog/speed-stability-and-priority/</guid>
+    <pubDate>Wed, 01 Apr 2026 09:00:00 +0800</pubDate>
+    <description>A math paper, a few lost marks, and a plan for the next exam.</description>
     <category>Daily</category>
   </item>
 </channel>

@@ -57,6 +57,20 @@
       "draft": false
     },
     {
+      "slug": "speed-stability-and-priority",
+      "date": "2026-04-01",
+      "category": "daily",
+      "title": {
+        "en": "Speed, Stability, and Priority",
+        "zh-Hans": "速度、稳定与优先级"
+      },
+      "subtitle": {
+        "en": "A math paper, a few lost marks, and a plan for the next exam.",
+        "zh-Hans": "一张数学试卷、几个丢掉的分数，以及下一场考试的调整计划。"
+      },
+      "draft": false
+    },
+    {
       "slug": "a-place-to-keep-the-days",
       "date": "2026-03-31",
       "category": "daily",

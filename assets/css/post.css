@@ -180,6 +180,22 @@ body {
   line-height: 1.6;
 }
 
+.post-body table.compact {
+  min-width: 0;
+}
+
+.post-body table.compact th,
+.post-body table.compact td {
+  padding: 0.5rem 0.6rem;
+}
+
+.post-body table.compact th:first-child,
+.post-body table.compact td:first-child,
+.post-body table.compact th:nth-child(2),
+.post-body table.compact td:nth-child(2) {
+  white-space: nowrap;
+}
+
 .post-body th,
 .post-body td {
   padding: 0.65rem 0.75rem;

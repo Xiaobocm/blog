@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "slug": "2026-year-in-review",
+      "date": "2027-01-01",
+      "category": "daily",
+      "title": {
+        "en": "2026 in Review: Code, Agents, and Finding My Pace",
+        "zh-Hans": "2026 年度总结：代码、Agent 和找回节奏的一年"
+      },
+      "subtitle": {
+        "en": "147 public contributions, 31 active days, and the parts of the year that happened away from the keyboard.",
+        "zh-Hans": "147 次公开贡献、31 个活跃日，以及键盘之外的那些部分。"
+      },
+      "draft": false
+    },
+    {
       "slug": "vibe-coding-and-a-reason-to-stay",
       "date": "2027-01-01",
       "category": "daily",

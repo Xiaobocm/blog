@@ -5,7 +5,7 @@
   <link>https://www.xiaobocm.com/zh/blog/</link>
   <description>关于模型、机器，以及两者之间那些地方的笔记。</description>
   <language>zh-Hans</language>
-  <lastBuildDate>Fri, 01 Jan 2027 23:25:18 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 23:37:34 +0800</lastBuildDate>
   <atom:link href="https://www.xiaobocm.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>时隔七十天，第三次重构</title>
@@ -93,7 +93,7 @@
     <guid isPermaLink="true">https://www.xiaobocm.com/zh/blog/agent-assisted-surveys/</guid>
     <pubDate>Sun, 11 Oct 2026 09:00:00 +0800</pubDate>
     <description>从 Agent 选型、Token 部署到实际操作，一份给新手的问卷辅助指南。</description>
-    <category>模型</category>
+    <category>Agent</category>
   </item>
   <item>
     <title>WorkBuddy 零基础上手指南：不写代码、不配 API，一句话让 AI 替你干活</title>
@@ -101,7 +101,15 @@
     <guid isPermaLink="true">https://www.xiaobocm.com/zh/blog/workbuddy-for-beginners/</guid>
     <pubDate>Sun, 11 Oct 2026 09:00:00 +0800</pubDate>
     <description>腾讯桌面 AI 智能体、浏览器自动化、积分机制，以及三步上手路径。</description>
-    <category>模型</category>
+    <category>Agent</category>
+  </item>
+  <item>
+    <title>2026 年度总结：代码、Agent 和找回节奏的一年</title>
+    <link>https://www.xiaobocm.com/zh/blog/2026-year-in-review/</link>
+    <guid isPermaLink="true">https://www.xiaobocm.com/zh/blog/2026-year-in-review/</guid>
+    <pubDate>Fri, 01 Jan 2027 09:00:00 +0800</pubDate>
+    <description>147 次公开贡献、31 个活跃日，以及键盘之外的那些部分。</description>
+    <category>日常</category>
   </item>
 </channel>
 </rss>

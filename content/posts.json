@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "slug": "vibe-coding-and-a-reason-to-stay",
+      "date": "2027-01-01",
+      "category": "daily",
+      "title": {
+        "en": "Vibe Coding and a Reason to Stay",
+        "zh-Hans": "Vibe Coding，和一个留下来的理由"
+      },
+      "subtitle": {
+        "en": "A coding plan, a changing mind, and a promise for the year ahead.",
+        "zh-Hans": "一个编程订阅、一次改变，以及写给新一年自己的承诺。"
+      },
+      "draft": false
+    },
+    {
+      "slug": "dev-journey",
+      "date": "2026-11-21",
+      "category": "daily",
+      "title": {
+        "en": "A Middle Schooler's Dev Journey",
+        "zh-Hans": "一个初中生的开发之路"
+      },
+      "subtitle": {
+        "en": "Seven days, a complete static site rebuild, and a shift from chasing aesthetics to focusing on content.",
+        "zh-Hans": "历时7天完成纯静态重构，从追求美观到注重内容。"
+      },
+      "draft": false
+    },
+    {
       "slug": "seventy-days-third-rebuild",
       "date": "2026-11-15",
       "category": "building",
@@ -25,20 +53,6 @@
       "subtitle": {
         "en": "A small group of people who take your half-formed idea seriously is an underrated research instrument.",
         "zh-Hans": "一群愿意认真对待你半成形想法的人，是被低估的研究工具。"
-      },
-      "draft": false
-    },
-    {
-      "slug": "dev-journey",
-      "date": "2026-11-21",
-      "category": "daily",
-      "title": {
-        "en": "A Middle Schooler's Dev Journey",
-        "zh-Hans": "一个初中生的开发之路"
-      },
-      "subtitle": {
-        "en": "Seven days, a complete static site rebuild, and a shift from chasing aesthetics to focusing on content.",
-        "zh-Hans": "历时7天完成纯静态重构，从追求美观到注重内容。"
       },
       "draft": false
     }

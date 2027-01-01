@@ -5,7 +5,7 @@
   <link>https://www.xiaobocm.com/blog/</link>
   <description>Notes on models, machines, and the places in between.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 21 Nov 2026 21:04:38 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 22:34:07 +0800</lastBuildDate>
   <atom:link href="https://www.xiaobocm.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Seventy Days, a Third Rebuild</title>
@@ -24,14 +24,6 @@
     <category>Building</category>
   </item>
   <item>
-    <title>Demo</title>
-    <link>https://www.xiaobocm.com/blog/demo/</link>
-    <guid isPermaLink="true">https://www.xiaobocm.com/blog/demo/</guid>
-    <pubDate>Fri, 21 Nov 2026 09:00:00 +0800</pubDate>
-    <description>What changed under the surface.</description>
-    <category>Building</category>
-  </item>
-  <item>
     <title>A Middle Schooler's Dev Journey</title>
     <link>https://www.xiaobocm.com/blog/dev-journey/</link>
     <guid isPermaLink="true">https://www.xiaobocm.com/blog/dev-journey/</guid>
@@ -39,5 +31,13 @@
     <description>Seven days, a complete static site rebuild, and a shift from chasing aesthetics to focusing on content.</description>
     <category>Daily</category>
 </item>
+  <item>
+    <title>Vibe Coding and a Reason to Stay</title>
+    <link>https://www.xiaobocm.com/blog/vibe-coding-and-a-reason-to-stay/</link>
+    <guid isPermaLink="true">https://www.xiaobocm.com/blog/vibe-coding-and-a-reason-to-stay/</guid>
+    <pubDate>Fri, 01 Jan 2027 09:00:00 +0800</pubDate>
+    <description>A coding plan, a changing mind, and a promise for the year ahead.</description>
+    <category>Daily</category>
+  </item>
 </channel>
 </rss>

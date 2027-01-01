@@ -49,14 +49,26 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.xiaobocm.com/blog/demo/</loc>
+    <loc>https://www.xiaobocm.com/blog/dev-journey/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.xiaobocm.com/zh/blog/dev-journey/</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.xiaobocm.com/zh/blog/demo/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <loc>https://www.xiaobocm.com/blog/vibe-coding-and-a-reason-to-stay/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.xiaobocm.com/zh/blog/vibe-coding-and-a-reason-to-stay/</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

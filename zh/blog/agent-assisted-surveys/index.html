@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-Hans" data-build="2027.01.01.10">
+<head>
+<meta charset="utf-8">
+<script>(function(){try{var t=localStorage.getItem('xb-theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>用 Agent 辅助完成问卷：新手实战指南 — Jason Xi</title>
+<meta name="description" content="从 Agent 选型、Token 部署到实际操作，一份给新手的问卷辅助指南。">
+<meta name="author" content="Jason Xi">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbfaf6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d151a" media="(prefers-color-scheme: dark)">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<link rel="canonical" href="https://www.xiaobocm.com/zh/blog/agent-assisted-surveys/">
+<link rel="alternate" hreflang="en" href="https://www.xiaobocm.com/blog/agent-assisted-surveys/">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.xiaobocm.com/zh/blog/agent-assisted-surveys/">
+<link rel="alternate" hreflang="x-default" href="https://www.xiaobocm.com/blog/agent-assisted-surveys/">
+<link rel="me" href="https://github.com/xiaobocm">
+<link rel="me" href="https://x.com/xiaobocm">
+<link rel="alternate" type="application/rss+xml" title="Jason Xi — 文章" href="https://www.xiaobocm.com/zh/feed.xml">
+<link rel="preload" href="../../../assets/fonts/spectral-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../assets/fonts/spectral-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../assets/fonts/space-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../../../assets/img/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="stylesheet" href="../../../assets/css/site.css?v=2027.01.01.10">
+<link rel="stylesheet" href="../../../assets/css/post.css?v=2027.01.01.10">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jason Xi">
+<meta property="og:title" content="用 Agent 辅助完成问卷：新手实战指南">
+<meta property="og:description" content="从 Agent 选型、Token 部署到实际操作，一份给新手的问卷辅助指南。">
+<meta property="og:url" content="https://www.xiaobocm.com/zh/blog/agent-assisted-surveys/">
+<meta property="og:image" content="https://www.xiaobocm.com/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="用 Agent 辅助完成问卷：新手实战指南">
+<meta name="twitter:description" content="从 Agent 选型、Token 部署到实际操作，一份给新手的问卷辅助指南。">
+<meta name="twitter:image" content="https://www.xiaobocm.com/assets/img/og.jpg">
+
+
+<meta property="article:published_time" content="2026-10-11T09:00:00+08:00">
+<meta property="article:author" content="Jason Xi">
+<meta property="article:section" content="模型">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"用 Agent 辅助完成问卷：新手实战指南","description":"从 Agent 选型、Token 部署到实际操作，一份给新手的问卷辅助指南。","datePublished":"2026-10-11","dateModified":"2026-10-11","author":{"@type":"Person","name":"Jason Xi","url":"https://www.xiaobocm.com/zh/"},"publisher":{"@type":"Person","name":"Jason Xi","url":"https://www.xiaobocm.com/zh/"},"image":"https://www.xiaobocm.com/assets/img/og.jpg","url":"https://www.xiaobocm.com/zh/blog/agent-assisted-surveys/","mainEntityOfPage":"https://www.xiaobocm.com/zh/blog/agent-assisted-surveys/","articleSection":"模型","inLanguage":"zh-Hans"}</script>
+<script defer src="../../../assets/js/site.js?v=2027.01.01.10"></script>
+<script defer src="../../../assets/js/particles.js?v=2027.01.01.10"></script>
+</head>
+<body>
+<canvas id="particles" aria-hidden="true"></canvas>
+<header class="site-nav-wrapper">
+  <a class="site-name" href="../../../zh/" aria-label="Jason Xi — 首页">
+    <img src="../../../assets/img/avatar-96.webp" alt="" width="96" height="96">
+    Jason Xi
+  </a>
+  <button class="hamburger" type="button" aria-expanded="false" aria-controls="site-nav" data-open-label="打开菜单" data-close-label="关闭菜单">
+    <span class="sr-only">打开菜单</span>
+    <span class="hamburger-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+  </button>
+  <nav class="site-nav" id="site-nav" aria-label="主要导览">
+    <a href="../../../zh/">关于</a>
+    <a href="../../../zh/blog/" aria-current="page">文章</a>
+    <div class="mobile-social">
+  <a href="https://x.com/xiaobocm" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/></svg></a>
+  <a href="https://github.com/xiaobocm" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+  <a href="https://www.sinoflare.com" target="_blank" rel="noopener" aria-label="SinoFlare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.6 3.8 9S14.5 18.5 12 21c-2.5-2.5-3.8-5.6-3.8-9S9.5 5.5 12 3Z"/></svg></a>
+  <a href="../../../zh/feed.xml" aria-label="RSS"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="5.5" cy="18.5" r="1.5" fill="currentColor" stroke="none"/><path d="M4 4a16 16 0 0 1 16 16M4 10a10 10 0 0 1 10 10"/></svg></a>
+</div>
+    <div class="mobile-lang" aria-label="语言">
+  <a href="../../../blog/agent-assisted-surveys/" lang="en" hreflang="en">EN</a>
+  <span aria-hidden="true">/</span>
+  <a href="./" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简</a>
+</div>
+  </nav>
+  <div class="site-tools">
+    <div class="lang-switch" aria-label="语言">
+  <a href="../../../blog/agent-assisted-surveys/" lang="en" hreflang="en">EN</a>
+  <span aria-hidden="true">/</span>
+  <a href="./" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简</a>
+</div>
+    <button class="theme-toggle" type="button" data-dark-label="切换至深色模式" data-light-label="切换至浅色模式" aria-label="切换至深色模式" title="切换至深色模式">
+  <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>
+  <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+    <div class="social-icons">
+  <a href="https://x.com/xiaobocm" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/></svg></a>
+  <a href="https://github.com/xiaobocm" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+  <a href="https://www.sinoflare.com" target="_blank" rel="noopener" aria-label="SinoFlare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.6 3.8 9S14.5 18.5 12 21c-2.5-2.5-3.8-5.6-3.8-9S9.5 5.5 12 3Z"/></svg></a>
+  <a href="../../../zh/feed.xml" aria-label="RSS"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="5.5" cy="18.5" r="1.5" fill="currentColor" stroke="none"/><path d="M4 4a16 16 0 0 1 16 16M4 10a10 10 0 0 1 10 10"/></svg></a>
+</div>
+  </div>
+</header>
+<main id="main" class="post-content">
+  <article>
+    <header class="post-header">
+      <p class="post-date">10-11-2026<span class="post-cat">模型</span></p>
+      <h1 class="post-heading">用 Agent 辅助完成问卷：新手实战指南</h1>
+    </header>
+    <div class="post-body">
+      <p><em>本文档使用 DeepSeek Flash 润色。</em></p>
+
+<p class="lead">本文面向新手，手把手教你用一个具备“电脑操作”或“内置浏览器”能力的 AI Agent，自动辅助完成学术问卷。我们将以 <code>zcode</code> 为主要示例，同时对比 <code>qoder</code>、<code>codex</code>、<code>deepseek harness</code> 及其社区衍生版本，帮助你在合规、开源的前提下，把重复性的填卷工作交给 Agent。</p>
+
+<h2>一、为什么需要 Agent 来做问卷？</h2>
+
+<p>学术问卷往往题量大、逻辑分支多、需要在网页上反复点击、滚动、选择。人工填写不仅耗时，还容易因为疲劳而前后矛盾。一个具备浏览器操作能力的 Agent，可以：</p>
+
+<ul>
+<li>自动读取题干与选项；</li>
+<li>理解图片类题目（量表图、示意图）；</li>
+<li>按预设逻辑作答并提交；</li>
+<li>通过使用统计实时查看 token 消耗。</li>
+</ul>
+
+<p>但要注意：Agent 的定位是“辅助”，不是“代答作弊”。请在你被允许的范围内使用，例如模拟测试、批量填答自己设计的问卷、或已获授权的数据采集场景。</p>
+
+<h2>二、Agent 选型对比</h2>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Agent</th><th>是否开源</th><th>是否内置浏览器 / 电脑操作</th><th>备注</th></tr></thead>
+<tbody>
+<tr><td><code>zcode</code></td><td>开源（推荐新手）</td><td>✅ 具备</td><td>配置简单，侧边栏可直接打开平台做题</td></tr>
+<tr><td><code>qoder</code></td><td>部分开源</td><td>✅ 具备</td><td>对部分学术问卷不提供答案，需注意</td></tr>
+<tr><td><code>codex</code></td><td>开源</td><td>✅ 具备</td><td>通用性强，可自行接入浏览器工具</td></tr>
+<tr><td><code>deepseek harness</code></td><td>开源</td><td>❌ 不具备内置浏览器</td><td>需借助第三方社区衍生版本，如 <code>orb</code> 等</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>关键提醒</h3>
+
+<ul>
+<li><code>qoder</code> 对部分学术问卷存在“不提供答案”的限制，遇到这类问卷它会拒绝作答，需提前测试。</li>
+<li><code>deepseek harness</code> 官方版本没有内置浏览器功能，无法直接操作网页，建议使用其社区衍生版本（如 <code>orb</code> 或其他带浏览器能力的分支）。</li>
+<li>优先选择开源 Agent，便于审计、二次开发和合规使用。</li>
+<li>新手强烈推荐 <code>zcode</code>，配置门槛最低。</li>
+</ul>
+
+<h2>三、前期准备</h2>
+
+<p>在开始之前，请准备好：</p>
+
+<ul>
+<li>一台电脑（能正常联网、运行浏览器）；</li>
+<li>一个 Agent（本文以 <code>zcode</code> 为例）；</li>
+<li>一个 token key，且额度建议在 2 亿 token 以上——问卷题量大、图片理解耗 token，额度不足很容易中途断掉。</li>
+</ul>
+
+<h2>四、步骤一：把 Token 部署到 Agent（以 zcode 为例）</h2>
+
+<ol>
+<li>打开 <code>zcode</code>，进入左下角「设置」；</li>
+<li>选择「模型设置」；</li>
+<li>点击「新建供货商」，填写你的 token 信息（API Key、Base URL 等）；</li>
+<li>模型选择非常关键：务必选择带有图片理解能力的模型，例如：</li>
+</ol>
+
+<ul>
+<li><code>deepseek flash</code></li>
+<li><code>glm5.3 flash</code></li>
+</ul>
+
+<p>⚠️ 避坑提示：部分“标准版”模型反而没有图片理解能力，例如 <code>glm5.3</code> 和 <code>deepseek v4 pro</code>。如果不使用带图片理解能力的模型，Agent 在读图题上会反复试错，导致做题速度极其缓慢。</p>
+
+<p>配置完成后，可在「使用统计」中查看 token 用量，随时掌握消耗情况。</p>
+
+<h2>五、步骤二：让 Agent 开始做题</h2>
+
+<ol>
+<li>在 <code>zcode</code> 右上角打开「切换面板」；</li>
+<li>对 <code>zcode</code> 直接回复指令，例如：</li>
+</ol>
+
+<blockquote><p>请在侧边栏打开平台，然后做题。</p></blockquote>
+
+<p>Agent 会在侧边栏中打开问卷平台，自动读取题目、理解图片、逐题作答。</p>
+
+<h2>六、实战建议与注意事项</h2>
+
+<ul>
+<li><strong>先小批量测试：</strong>用几道题验证模型是否能正确读图、作答，再放量。</li>
+<li><strong>监控 token 用量：</strong>通过「使用统计」观察消耗速度，避免额度提前耗尽。</li>
+<li><strong>图片题优先：</strong>确认所选模型具备图片理解能力，这是提速的核心。</li>
+<li><strong>合规使用：</strong>仅在你被授权或用于自测的场景下使用 Agent 辅助问卷。</li>
+<li><strong>备用方案：</strong>如果 <code>qoder</code> 拒绝作答，可切换到 <code>zcode</code> 或 <code>codex</code>；如果只有 <code>deepseek harness</code>，请改用其带浏览器的社区衍生版本。</li>
+</ul>
+
+<h2>七、小结</h2>
+
+<p>用 Agent 辅助完成问卷，核心就三步：</p>
+
+<ol>
+<li><strong>准备：</strong>一台电脑 + 一个开源 Agent + 2 亿以上 token key；</li>
+<li><strong>部署：</strong>把 token 填入 Agent，选择带图片理解能力的模型；</li>
+<li><strong>执行：</strong>让 Agent 打开平台并自动做题。</li>
+</ol>
+
+<p>新手从 <code>zcode</code> 入手最稳妥；遇到限制再考虑 <code>qoder</code>、<code>codex</code> 或 <code>deepseek harness</code> 的衍生版本。掌握这套流程后，你就能把繁琐的填卷工作交给 Agent，把精力留给真正需要思考的地方。</p>
+    </div>
+  </article>
+  <p class="post-footer"><a href="../../">首页</a></p>
+</main>
+</body>
+</html>

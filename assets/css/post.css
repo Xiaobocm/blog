@@ -166,6 +166,36 @@ body {
   font-size: 0.72em;
 }
 
+.post-body .table-wrap {
+  margin: 1.5em 0;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.post-body table {
+  width: 100%;
+  min-width: 540px;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+.post-body th,
+.post-body td {
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+
+.post-body th {
+  background: var(--code-bg);
+  color: var(--text-secondary);
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+}
+
 .post-body hr {
   width: 50%;
   margin: 2em auto;

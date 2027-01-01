@@ -55,6 +55,20 @@
         "zh-Hans": "一群愿意认真对待你半成形想法的人，是被低估的研究工具。"
       },
       "draft": false
+    },
+    {
+      "slug": "roots-across-the-sea",
+      "date": "2026-03-30",
+      "category": "daily",
+      "title": {
+        "en": "Roots Across the Sea",
+        "zh-Hans": "海那边的根"
+      },
+      "subtitle": {
+        "en": "A dinner with Uncle Robin, a family story spanning a century, and a promise I made the next morning.",
+        "zh-Hans": "与 Robin 叔叔的一顿晚饭，一个跨越百年的家族故事，以及第二天早上我下的决心。"
+      },
+      "draft": false
     }
   ]
 }

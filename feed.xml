@@ -5,7 +5,7 @@
   <link>https://www.xiaobocm.com/blog/</link>
   <description>Notes on models, machines, and the places in between.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 01 Jan 2027 22:34:07 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 22:59:58 +0800</lastBuildDate>
   <atom:link href="https://www.xiaobocm.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Seventy Days, a Third Rebuild</title>
@@ -37,6 +37,14 @@
     <guid isPermaLink="true">https://www.xiaobocm.com/blog/vibe-coding-and-a-reason-to-stay/</guid>
     <pubDate>Fri, 01 Jan 2027 09:00:00 +0800</pubDate>
     <description>A coding plan, a changing mind, and a promise for the year ahead.</description>
+    <category>Daily</category>
+  </item>
+  <item>
+    <title>Roots Across the Sea</title>
+    <link>https://www.xiaobocm.com/blog/roots-across-the-sea/</link>
+    <guid isPermaLink="true">https://www.xiaobocm.com/blog/roots-across-the-sea/</guid>
+    <pubDate>Mon, 30 Mar 2026 09:00:00 +0800</pubDate>
+    <description>A dinner with Uncle Robin, a family story spanning a century, and a promise I made the next morning.</description>
     <category>Daily</category>
   </item>
 </channel>

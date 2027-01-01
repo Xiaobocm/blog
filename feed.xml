@@ -5,7 +5,7 @@
   <link>https://www.xiaobocm.com/blog/</link>
   <description>Notes on models, machines, and the places in between.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 01 Jan 2027 23:37:34 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 23:50:18 +0800</lastBuildDate>
   <atom:link href="https://www.xiaobocm.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Seventy Days, a Third Rebuild</title>
@@ -109,6 +109,14 @@
     <guid isPermaLink="true">https://www.xiaobocm.com/blog/2026-year-in-review/</guid>
     <pubDate>Fri, 01 Jan 2027 09:00:00 +0800</pubDate>
     <description>147 public contributions, 31 active days, and the parts of the year that happened away from the keyboard.</description>
+    <category>Daily</category>
+  </item>
+  <item>
+    <title>The First Note of the Year</title>
+    <link>https://www.xiaobocm.com/blog/first-note-of-the-year/</link>
+    <guid isPermaLink="true">https://www.xiaobocm.com/blog/first-note-of-the-year/</guid>
+    <pubDate>Fri, 01 Jan 2027 23:27:00 +0800</pubDate>
+    <description>On acne, old blog posts, Vibe Coding, New Year's Eve, and a few people and small things.</description>
     <category>Daily</category>
   </item>
 </channel>

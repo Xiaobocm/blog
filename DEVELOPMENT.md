@@ -2,7 +2,7 @@
 
 This site is deliberately plain: HTML, CSS, and a small amount of vanilla JavaScript. There is no build step and no runtime dependency.
 
-The blog currently starts with thirteen notes. Everything needed to add the next one is described below.
+The blog currently starts with fourteen notes. Everything needed to add the next one is described below.
 
 ## Directory map
 

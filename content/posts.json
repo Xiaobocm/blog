@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "slug": "first-note-of-the-year",
+      "date": "2027-01-01",
+      "category": "daily",
+      "title": {
+        "en": "The First Note of the Year",
+        "zh-Hans": "新年的第一篇随笔"
+      },
+      "subtitle": {
+        "en": "After a shower, with my hair still drying, a few small things before tomorrow morning's math class.",
+        "zh-Hans": "洗完澡，晾着头发，在明早的数学课之前写下的几件小事。"
+      },
+      "draft": false
+    },
+    {
       "slug": "2026-year-in-review",
       "date": "2027-01-01",
       "category": "daily",

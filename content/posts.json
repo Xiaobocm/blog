@@ -71,6 +71,20 @@
       "draft": false
     },
     {
+      "slug": "workbuddy-for-beginners",
+      "date": "2026-10-11",
+      "category": "models",
+      "title": {
+        "en": "WorkBuddy for Absolute Beginners: No Code, No API, Just Ask",
+        "zh-Hans": "WorkBuddy 零基础上手指南：不写代码、不配 API，一句话让 AI 替你干活"
+      },
+      "subtitle": {
+        "en": "Tencent's desktop AI agent, browser automation, credits, and a three-step start.",
+        "zh-Hans": "腾讯桌面 AI 智能体、浏览器自动化、积分机制，以及三步上手路径。"
+      },
+      "draft": false
+    },
+    {
       "slug": "a-flag-a-tablet-and-room-to-grow",
       "date": "2026-09-12",
       "category": "daily",

@@ -5,7 +5,7 @@
   <link>https://www.xiaobocm.com/blog/</link>
   <description>Notes on models, machines, and the places in between.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 01 Jan 2027 23:15:21 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 23:17:51 +0800</lastBuildDate>
   <atom:link href="https://www.xiaobocm.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Seventy Days, a Third Rebuild</title>
@@ -93,6 +93,14 @@
     <guid isPermaLink="true">https://www.xiaobocm.com/blog/agent-assisted-surveys/</guid>
     <pubDate>Sun, 11 Oct 2026 09:00:00 +0800</pubDate>
     <description>A beginner's guide to browser-capable agents, token setup, and a safer way to handle repetitive survey work.</description>
+    <category>Models</category>
+  </item>
+  <item>
+    <title>WorkBuddy for Absolute Beginners: No Code, No API, Just Ask</title>
+    <link>https://www.xiaobocm.com/blog/workbuddy-for-beginners/</link>
+    <guid isPermaLink="true">https://www.xiaobocm.com/blog/workbuddy-for-beginners/</guid>
+    <pubDate>Sun, 11 Oct 2026 09:00:00 +0800</pubDate>
+    <description>Tencent's desktop AI agent, browser automation, credits, and a three-step start.</description>
     <category>Models</category>
   </item>
 </channel>

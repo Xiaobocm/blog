@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en" data-build="2027.01.01.11">
+<head>
+<meta charset="utf-8">
+<script>(function(){try{var t=localStorage.getItem('xb-theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WorkBuddy for Absolute Beginners: No Code, No API, Just Ask — Jason Xi</title>
+<meta name="description" content="Tencent&#x27;s desktop AI agent, browser automation, credits, and a three-step start.">
+<meta name="author" content="Jason Xi">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbfaf6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d151a" media="(prefers-color-scheme: dark)">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<link rel="canonical" href="https://www.xiaobocm.com/blog/workbuddy-for-beginners/">
+<link rel="alternate" hreflang="en" href="https://www.xiaobocm.com/blog/workbuddy-for-beginners/">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.xiaobocm.com/zh/blog/workbuddy-for-beginners/">
+<link rel="alternate" hreflang="x-default" href="https://www.xiaobocm.com/blog/workbuddy-for-beginners/">
+<link rel="me" href="https://github.com/xiaobocm">
+<link rel="me" href="https://x.com/xiaobocm">
+<link rel="alternate" type="application/rss+xml" title="Jason Xi — Notes" href="https://www.xiaobocm.com/feed.xml">
+<link rel="preload" href="../../assets/fonts/spectral-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/spectral-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/space-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../../assets/img/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../assets/css/site.css?v=2027.01.01.11">
+<link rel="stylesheet" href="../../assets/css/post.css?v=2027.01.01.11">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jason Xi">
+<meta property="og:title" content="WorkBuddy for Absolute Beginners: No Code, No API, Just Ask">
+<meta property="og:description" content="Tencent&#x27;s desktop AI agent, browser automation, credits, and a three-step start.">
+<meta property="og:url" content="https://www.xiaobocm.com/blog/workbuddy-for-beginners/">
+<meta property="og:image" content="https://www.xiaobocm.com/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WorkBuddy for Absolute Beginners: No Code, No API, Just Ask">
+<meta name="twitter:description" content="Tencent&#x27;s desktop AI agent, browser automation, credits, and a three-step start.">
+<meta name="twitter:image" content="https://www.xiaobocm.com/assets/img/og.jpg">
+
+
+<meta property="article:published_time" content="2026-10-11T09:00:00+08:00">
+<meta property="article:author" content="Jason Xi">
+<meta property="article:section" content="Models">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"WorkBuddy for Absolute Beginners: No Code, No API, Just Ask","description":"Tencent's desktop AI agent, browser automation, credits, and a three-step start.","datePublished":"2026-10-11","dateModified":"2026-10-11","author":{"@type":"Person","name":"Jason Xi","url":"https://www.xiaobocm.com/"},"publisher":{"@type":"Person","name":"Jason Xi","url":"https://www.xiaobocm.com/"},"image":"https://www.xiaobocm.com/assets/img/og.jpg","url":"https://www.xiaobocm.com/blog/workbuddy-for-beginners/","mainEntityOfPage":"https://www.xiaobocm.com/blog/workbuddy-for-beginners/","articleSection":"Models","inLanguage":"en"}</script>
+<script defer src="../../assets/js/site.js?v=2027.01.01.11"></script>
+<script defer src="../../assets/js/particles.js?v=2027.01.01.11"></script>
+</head>
+<body>
+<canvas id="particles" aria-hidden="true"></canvas>
+<header class="site-nav-wrapper">
+  <a class="site-name" href="../../" aria-label="Jason Xi — home">
+    <img src="../../assets/img/avatar-96.webp" alt="" width="96" height="96">
+    Jason Xi
+  </a>
+  <button class="hamburger" type="button" aria-expanded="false" aria-controls="site-nav" data-open-label="Open menu" data-close-label="Close menu">
+    <span class="sr-only">Open menu</span>
+    <span class="hamburger-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+  </button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary">
+    <a href="../../">About</a>
+    <a href="../../blog/" aria-current="page">Blog</a>
+    <div class="mobile-social">
+  <a href="https://x.com/xiaobocm" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/></svg></a>
+  <a href="https://github.com/xiaobocm" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+  <a href="https://www.sinoflare.com" target="_blank" rel="noopener" aria-label="SinoFlare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.6 3.8 9S14.5 18.5 12 21c-2.5-2.5-3.8-5.6-3.8-9S9.5 5.5 12 3Z"/></svg></a>
+  <a href="../../feed.xml" aria-label="RSS feed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="5.5" cy="18.5" r="1.5" fill="currentColor" stroke="none"/><path d="M4 4a16 16 0 0 1 16 16M4 10a10 10 0 0 1 10 10"/></svg></a>
+</div>
+<div class="mobile-lang" aria-label="Language">
+  <a href="./" lang="en" hreflang="en" aria-current="page">EN</a>
+  <span aria-hidden="true">/</span>
+  <a href="../../zh/blog/workbuddy-for-beginners/" lang="zh-Hans" hreflang="zh-Hans">简</a>
+</div>
+  </nav>
+  <div class="site-tools">
+  <div class="lang-switch" aria-label="Language">
+  <a href="./" lang="en" hreflang="en" aria-current="page">EN</a>
+  <span aria-hidden="true">/</span>
+  <a href="../../zh/blog/workbuddy-for-beginners/" lang="zh-Hans" hreflang="zh-Hans">简</a>
+</div>
+  <button class="theme-toggle" type="button" data-dark-label="Switch to dark theme" data-light-label="Switch to light theme" aria-label="Switch to dark theme" title="Switch to dark theme">
+  <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>
+  <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="social-icons">
+  <a href="https://x.com/xiaobocm" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/></svg></a>
+  <a href="https://github.com/xiaobocm" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+  <a href="https://www.sinoflare.com" target="_blank" rel="noopener" aria-label="SinoFlare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.6 3.8 9S14.5 18.5 12 21c-2.5-2.5-3.8-5.6-3.8-9S9.5 5.5 12 3Z"/></svg></a>
+  <a href="../../feed.xml" aria-label="RSS feed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="5.5" cy="18.5" r="1.5" fill="currentColor" stroke="none"/><path d="M4 4a16 16 0 0 1 16 16M4 10a10 10 0 0 1 10 10"/></svg></a>
+</div>
+</div>
+</header>
+
+<main id="main" class="post-content">
+  <article>
+    <header class="post-header">
+      <p class="post-date">10-11-2026<span class="post-cat">Models</span></p>
+      <h1 class="post-heading">WorkBuddy for Absolute Beginners: No Code, No API, Just Ask</h1>
+    </header>
+    <div class="post-body">
+      <p><em>This article was generated with DeepSeek Flash.</em></p>
+
+<p class="lead">If you have never touched an AI Agent and the words “deployment,” “Token,” and “API Key” already give you a headache, WorkBuddy is one of the lowest-friction places to start. You can log in by scanning a WeChat QR code, use credits instead of API configuration, and get built-in browser automation. You do not need to understand the stack; you only need to type.</p>
+
+<h2>1. What is WorkBuddy, and why is it good for beginners?</h2>
+
+<p>WorkBuddy is an AI-native desktop agent workbench launched by Tencent Cloud in March 2026. Its positioning is fundamentally different from an ordinary AI chat tool:</p>
+
+<p>An ordinary AI answers your question. WorkBuddy takes a goal, breaks it down, operates the computer, and delivers a result.</p>
+
+<p>For beginners, it removes three of the most discouraging barriers:</p>
+
+<p><strong>First, you do not need an API key.</strong> Many open-source Agents require you to register with a model provider, top up, copy a key, and fill in a Base URL — many steps, and many chances to make a mistake. WorkBuddy uses credits instead. You use the platform’s built-in models directly and never touch API configuration. Scan the WeChat QR code and you can start.</p>
+
+<p><strong>Second, you do not have to set up an environment.</strong> It runs in both cloud and local modes, and the desktop app works after installation. You do not need to deploy a server, configure Python, or learn a command line.</p>
+
+<p><strong>Third, there is a free quota.</strong> New users receive 5,000 Credits on sign-up, and you can earn more by checking in every day. The free plan includes a basic 500 credits per month, which is enough for light use. At roughly 1 credit ≈ 31,874 Tokens, 5,000 Credits is effectively tens of millions of tokens of free trial.</p>
+
+<h2>2. Browser automation: the core capability for surveys and forms</h2>
+
+<p>WorkBuddy has built-in browser automation, which is what lets it “do work on the web for you.” It operates in a real browser (Chromium), rather than calling an API. Anything a person can click on a page, it can usually do too.</p>
+
+<p>What it can do:</p>
+
+<ul>
+<li><strong>Fill and submit forms:</strong> log in, search, submit information, and handle multi-step forms with one instruction.</li>
+<li><strong>Scrape and organize web pages:</strong> open list pages and product pages and extract titles, prices, body text, and other structured data.</li>
+<li><strong>Take screenshots:</strong> capture a full page or a selected area to keep a record of the page state.</li>
+<li><strong>Run scheduled checks:</strong> open a page every day and check for updates or anomalies.</li>
+</ul>
+
+<p>Local execution is an important advantage: the Agent runs in the browser on your own computer, so login state and data stay local. That is safer than handing your password to a third-party cloud script.</p>
+
+<h3>Key skill: agent-browser</h3>
+
+<p>This is the core Skill for browser automation. In community reviews, <code>agent-browser</code> is ranked as the number-one skill to install in WorkBuddy. It includes stealth, fingerprint protection, proxy support, and CAPTCHA handling, so it behaves more like a person using a web page: reading, clicking, scrolling, and filling in forms naturally.</p>
+
+<p>Good news: WorkBuddy already includes <code>agent-browser</code>, at <code>/.workbuddy/plugins/harketplaces/codebuddy-plugins-official/plugins/agent-browser</code>. It uses system Chrome CDP and does not require a separate installation.</p>
+
+<p>If you encounter strict login walls or slider verification, you can install <code>browser-automation-toolbox</code> as a fallback. It provides four scraping approaches with automatic fallback.</p>
+
+<h2>3. How credits work, and how to save them</h2>
+
+<p>WorkBuddy uses credits to measure the resource consumption of AI tasks. Every conversation request consumes credits, and the amount depends on task complexity and the model used.</p>
+
+<p>For beginners, the logic for saving credits is simple:</p>
+
+<p><strong>For light use, rely on the free quota.</strong> An occasional edit, a search, or a quick task is usually covered by the free monthly credits and daily check-ins.</p>
+
+<p><strong>Credits are issued monthly and expire within the month; they do not accumulate.</strong> A personal monthly membership’s credits are valid from the purchase date to the same date next month. After expiry, the quota drops to the trial plan. So do not stockpile; use what you need.</p>
+
+<p><strong>You can see usage in the bill.</strong> There is an open-source community tool called <code>buddyToken</code> that runs locally and connects the official credit bill with local token consumption, so you can see the actual cost of each request.</p>
+
+<h2>4. Three steps for absolute beginners</h2>
+
+<p><strong>Step one: download, install, and scan to log in.</strong></p>
+
+<p>Download the desktop app from the WorkBuddy website or an app store. Log in by scanning the WeChat QR code. New users receive 5,000 credits.</p>
+
+<p><strong>Step two: confirm agent-browser is ready.</strong></p>
+
+<p><code>agent-browser</code> is built in, so you do not need to install it manually. If you cannot find it in the skills list, search the skill marketplace to confirm.</p>
+
+<p><strong>Step three: give instructions in Chinese.</strong></p>
+
+<p>You do not need to learn a prompt format. Just say what you want. For example:</p>
+
+<blockquote><p>Open this survey link, answer the questions one by one, use image understanding for image questions, and submit when finished.</p></blockquote>
+
+<p>Or use a prompt template verified by the community:</p>
+
+<blockquote><p>Use /agent-browser, open [link], complete the survey inside, choose the most appropriate option for each question according to its content, and take a screenshot to tell me when it is done.</p></blockquote>
+
+<h2>5. An objective reminder</h2>
+
+<p>When WorkBuddy first launched in March 2026, early users reported stability issues: login loops, a language-switching bug, and context loss. The team iterated quickly, releasing an update on the fourth day and adding direct WeChat integration and automated task flows.</p>
+
+<p>By September 2026, the WorkBuddy open platform was officially launched, bringing in more than 100 ecosystem partners across hardware, industry applications, and developers. According to Analysys data, its domestic PC AI-native office agent market had more than 20 million visits in June, ranking first in the industry. Product maturity has improved noticeably since the early days, but as a product still iterating quickly, occasional bugs are normal.</p>
+
+<p>My bottom-line advice: start with the free credits. If it feels useful, consider whether you need more quota. Do not buy a plan on day one.</p>
+    </div>
+  </article>
+  <p class="post-footer"><a href="../../">Home</a></p>
+</main>
+
+</body>
+</html>

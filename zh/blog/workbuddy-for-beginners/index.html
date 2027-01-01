@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-Hans" data-build="2027.01.01.11">
+<head>
+<meta charset="utf-8">
+<script>(function(){try{var t=localStorage.getItem('xb-theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WorkBuddy 零基础上手指南：不写代码、不配 API，一句话让 AI 替你干活 — Jason Xi</title>
+<meta name="description" content="腾讯桌面 AI 智能体、浏览器自动化、积分机制，以及三步上手路径。">
+<meta name="author" content="Jason Xi">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbfaf6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d151a" media="(prefers-color-scheme: dark)">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<link rel="canonical" href="https://www.xiaobocm.com/zh/blog/workbuddy-for-beginners/">
+<link rel="alternate" hreflang="en" href="https://www.xiaobocm.com/blog/workbuddy-for-beginners/">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.xiaobocm.com/zh/blog/workbuddy-for-beginners/">
+<link rel="alternate" hreflang="x-default" href="https://www.xiaobocm.com/blog/workbuddy-for-beginners/">
+<link rel="me" href="https://github.com/xiaobocm">
+<link rel="me" href="https://x.com/xiaobocm">
+<link rel="alternate" type="application/rss+xml" title="Jason Xi — 文章" href="https://www.xiaobocm.com/zh/feed.xml">
+<link rel="preload" href="../../../assets/fonts/spectral-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../assets/fonts/spectral-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../assets/fonts/space-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../../../assets/img/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="stylesheet" href="../../../assets/css/site.css?v=2027.01.01.11">
+<link rel="stylesheet" href="../../../assets/css/post.css?v=2027.01.01.11">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jason Xi">
+<meta property="og:title" content="WorkBuddy 零基础上手指南：不写代码、不配 API，一句话让 AI 替你干活">
+<meta property="og:description" content="腾讯桌面 AI 智能体、浏览器自动化、积分机制，以及三步上手路径。">
+<meta property="og:url" content="https://www.xiaobocm.com/zh/blog/workbuddy-for-beginners/">
+<meta property="og:image" content="https://www.xiaobocm.com/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WorkBuddy 零基础上手指南：不写代码、不配 API，一句话让 AI 替你干活">
+<meta name="twitter:description" content="腾讯桌面 AI 智能体、浏览器自动化、积分机制，以及三步上手路径。">
+<meta name="twitter:image" content="https://www.xiaobocm.com/assets/img/og.jpg">
+
+
+<meta property="article:published_time" content="2026-10-11T09:00:00+08:00">
+<meta property="article:author" content="Jason Xi">
+<meta property="article:section" content="模型">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"WorkBuddy 零基础上手指南：不写代码、不配 API，一句话让 AI 替你干活","description":"腾讯桌面 AI 智能体、浏览器自动化、积分机制，以及三步上手路径。","datePublished":"2026-10-11","dateModified":"2026-10-11","author":{"@type":"Person","name":"Jason Xi","url":"https://www.xiaobocm.com/zh/"},"publisher":{"@type":"Person","name":"Jason Xi","url":"https://www.xiaobocm.com/zh/"},"image":"https://www.xiaobocm.com/assets/img/og.jpg","url":"https://www.xiaobocm.com/zh/blog/workbuddy-for-beginners/","mainEntityOfPage":"https://www.xiaobocm.com/zh/blog/workbuddy-for-beginners/","articleSection":"模型","inLanguage":"zh-Hans"}</script>
+<script defer src="../../../assets/js/site.js?v=2027.01.01.11"></script>
+<script defer src="../../../assets/js/particles.js?v=2027.01.01.11"></script>
+</head>
+<body>
+<canvas id="particles" aria-hidden="true"></canvas>
+<header class="site-nav-wrapper">
+  <a class="site-name" href="../../../zh/" aria-label="Jason Xi — 首页">
+    <img src="../../../assets/img/avatar-96.webp" alt="" width="96" height="96">
+    Jason Xi
+  </a>
+  <button class="hamburger" type="button" aria-expanded="false" aria-controls="site-nav" data-open-label="打开菜单" data-close-label="关闭菜单">
+    <span class="sr-only">打开菜单</span>
+    <span class="hamburger-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+  </button>
+  <nav class="site-nav" id="site-nav" aria-label="主要导览">
+    <a href="../../../zh/">关于</a>
+    <a href="../../../zh/blog/" aria-current="page">文章</a>
+    <div class="mobile-social">
+  <a href="https://x.com/xiaobocm" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/></svg></a>
+  <a href="https://github.com/xiaobocm" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+  <a href="https://www.sinoflare.com" target="_blank" rel="noopener" aria-label="SinoFlare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.6 3.8 9S14.5 18.5 12 21c-2.5-2.5-3.8-5.6-3.8-9S9.5 5.5 12 3Z"/></svg></a>
+  <a href="../../../zh/feed.xml" aria-label="RSS"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="5.5" cy="18.5" r="1.5" fill="currentColor" stroke="none"/><path d="M4 4a16 16 0 0 1 16 16M4 10a10 10 0 0 1 10 10"/></svg></a>
+</div>
+    <div class="mobile-lang" aria-label="语言">
+  <a href="../../../blog/workbuddy-for-beginners/" lang="en" hreflang="en">EN</a>
+  <span aria-hidden="true">/</span>
+  <a href="./" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简</a>
+</div>
+  </nav>
+  <div class="site-tools">
+    <div class="lang-switch" aria-label="语言">
+  <a href="../../../blog/workbuddy-for-beginners/" lang="en" hreflang="en">EN</a>
+  <span aria-hidden="true">/</span>
+  <a href="./" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简</a>
+</div>
+    <button class="theme-toggle" type="button" data-dark-label="切换至深色模式" data-light-label="切换至浅色模式" aria-label="切换至深色模式" title="切换至深色模式">
+  <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>
+  <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+    <div class="social-icons">
+  <a href="https://x.com/xiaobocm" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/></svg></a>
+  <a href="https://github.com/xiaobocm" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+  <a href="https://www.sinoflare.com" target="_blank" rel="noopener" aria-label="SinoFlare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.6 3.8 9S14.5 18.5 12 21c-2.5-2.5-3.8-5.6-3.8-9S9.5 5.5 12 3Z"/></svg></a>
+  <a href="../../../zh/feed.xml" aria-label="RSS"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="5.5" cy="18.5" r="1.5" fill="currentColor" stroke="none"/><path d="M4 4a16 16 0 0 1 16 16M4 10a10 10 0 0 1 10 10"/></svg></a>
+</div>
+  </div>
+</header>
+<main id="main" class="post-content">
+  <article>
+    <header class="post-header">
+      <p class="post-date">10-11-2026<span class="post-cat">模型</span></p>
+      <h1 class="post-heading">WorkBuddy 零基础上手指南：不写代码、不配 API，一句话让 AI 替你干活</h1>
+    </header>
+    <div class="post-body">
+      <p><em>该文章由 DeepSeek Flash 生成。</em></p>
+
+<p class="lead">如果你之前从没碰过 AI Agent，觉得“部署”“Token”“API Key”这些词看着就头疼，那 WorkBuddy 是目前上手成本最低的选择之一。微信扫码就能用，积分制代替 API 配置，内置浏览器操作能力——不需要懂技术，只需要会打字。</p>
+
+<h2>一、WorkBuddy 是什么，为什么适合零基础</h2>
+
+<p>WorkBuddy 是腾讯云推出的 AI 原生桌面智能体工作台，2026 年 3 月正式上线。它的定位和普通 AI 对话工具有本质区别：</p>
+
+<p>普通 AI：你问，它答。WorkBuddy：你给一个目标，它自己拆解、自己操作、自己交付结果。</p>
+
+<p>对于零基础用户，WorkBuddy 解决了三个最劝退的问题：</p>
+
+<p><strong>第一，不用配 API Key。</strong>很多开源 Agent 需要你注册模型厂商、充值、复制 Key、填 Base URL，步骤多还容易出错。WorkBuddy 改用积分制，用户直接使用平台内置的模型，不需要接触任何 API 配置。微信扫码登录即可开始。</p>
+
+<p><strong>第二，不用自己装环境。</strong>云端和本机双模式运行，桌面端下载安装就能用。不需要部署服务器、不需要配 Python 环境、不需要懂命令行。</p>
+
+<p><strong>第三，有免费额度。</strong>新用户注册即送 5000 Credits，每天还能签到领积分。免费版每月基础额度 500 积分，低频使用完全够用。按 1 积分约等于 31874 Tokens 换算，5000 Credits 相当于几千万 Token 的免费体验量。</p>
+
+<h2>二、浏览器自动化：做问卷、填表单的核心能力</h2>
+
+<p>WorkBuddy 内置了浏览器自动化能力，这是它能“替你在网页上干活”的关键。它本质上是在真实浏览器（Chromium）里操作，而不是调用 API——只要人能在网页上点的，它基本都能做。</p>
+
+<p>具体能做什么：</p>
+
+<ul>
+<li><strong>表单填写与提交：</strong>登录、搜索、提交信息，多步填表流程一句话交代清楚。</li>
+<li><strong>网页抓取与整理：</strong>打开列表页、商品页，自动提取标题、价格、正文等结构化数据。</li>
+<li><strong>截图取证：</strong>整页或区域截图，留存页面状态。</li>
+<li><strong>定时巡检：</strong>每天自动打开指定页面，检查更新或异常。</li>
+</ul>
+
+<p>本地运行是 WorkBuddy 的一个重要优势：智能体跑在你自己的电脑浏览器里，账号登录状态和数据不出本地，比把密码交给第三方云端脚本更稳妥。</p>
+
+<h3>关键技能：agent-browser</h3>
+
+<p>这是做网页自动化最核心的 Skill。社区测评中，<code>agent-browser</code> 被列为 WorkBuddy 最应该安装的技能第一名。它内置隐身、防指纹、代理和 CAPTCHA 处理能力，更接近“真人在操作网页”——读取、点击、滚动、填写都很自然。</p>
+
+<p>好消息是，WorkBuddy 已经内置了 <code>agent-browser</code>，路径在 <code>/.workbuddy/plugins/harketplaces/codebuddy-plugins-official/plugins/agent-browser</code>，走系统 Chrome CDP，不需要额外安装。</p>
+
+<p>如果你遇到登录墙或滑块验证比较严格的网站，可以再装一个 <code>browser-automation-toolbox</code> 作为兜底，它提供 4 套爬虫方案自动降级。</p>
+
+<h2>三、积分怎么用、怎么省</h2>
+
+<p>WorkBuddy 用积分衡量 AI 任务的资源消耗。所有对话请求都消耗积分，消耗量取决于任务复杂度和所用模型。</p>
+
+<p>对于零基础用户，省积分的核心逻辑很简单：</p>
+
+<p><strong>低频使用就靠免费额度。</strong>偶尔改改文案、搜点东西，免费版每月送的积分加上每日签到基本够用。</p>
+
+<p><strong>积分按月发放，当月有效，不累积。</strong>个人版月会员的积分有效期为新购当日到次月当日，到期后额度降为体验版。所以不用囤，用多少算多少。</p>
+
+<p><strong>用量可以在账单里看清。</strong>如果你想知道每一分积分花在哪了，社区有开源工具 <code>buddyToken</code> 可以本地运行，把官方积分账单和本地 Token 消耗关联起来，看清每次请求的实际消耗。</p>
+
+<h2>四、零基础上手三步走</h2>
+
+<p><strong>第一步：下载安装，扫码登录。</strong></p>
+
+<p>去 WorkBuddy 官网或应用商店下载桌面端。微信扫码登录，新用户领 5000 积分。</p>
+
+<p><strong>第二步：确认 agent-browser 已就绪。</strong></p>
+
+<p><code>agent-browser</code> 是内置的，不需要手动安装。如果在技能列表里找不到，可以在技能市场搜索确认。</p>
+
+<p><strong>第三步：用中文下指令。</strong></p>
+
+<p>不需要学提示词格式。直接说你要什么。例如：</p>
+
+<blockquote><p>打开这个问卷链接，帮我逐题作答，遇到图片题用图片理解能力处理，做完提交。</p></blockquote>
+
+<p>或者用社区验证过的提示词模板：</p>
+
+<blockquote><p>使用 /agent-browser，打开 [链接]，帮我完成里面的问卷，每道题根据题目内容选择最合适的选项，完成后截图告诉我。</p></blockquote>
+
+<h2>五、客观提醒</h2>
+
+<p>WorkBuddy 在 2026 年 3 月刚上线时，曾被早期用户反馈存在稳定性问题——登录循环、语言切换 Bug、吞上下文等。此后官方快速迭代，上线第四天就更新了版本，支持微信直连和自动化任务流。</p>
+
+<p>到 2026 年 9 月，WorkBuddy 开放平台正式上线，首批引入超百家生态伙伴，覆盖硬件、行业应用和开发者三层。根据易观数据，其在国内 PC 端 AI 原生办公智能体市场 6 月单月访问量突破 2000 万，位居行业第一。产品成熟度相比早期已有明显提升，但作为仍在快速迭代中的产品，遇到个别 Bug 属于正常范围。</p>
+
+<p>底线建议：先拿免费积分试。觉得顺手，再考虑是否需要更多额度。不要一上来就买套餐。</p>
+    </div>
+  </article>
+  <p class="post-footer"><a href="../../">首页</a></p>
+</main>
+</body>
+</html>

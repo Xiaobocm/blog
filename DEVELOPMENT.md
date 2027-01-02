@@ -247,7 +247,7 @@ The version bump updates `data-build` and `?v=` in every HTML file, `build.json`
 ## Interface skins
 
 - Two interfaces share the same HTML, `site.js`, content pages, routes, and `content/posts.json`. Only the presentation changes: `html[data-ui="studio"]` selects Studio; `classic` (or no attribute) selects the original interface.
-- New visitors get Studio. The top-right **UI** menu switches instantly, stores the choice in `localStorage` under `xb-ui`, and works in both interfaces.
+- New visitors get Classic; Studio is one click away. Returning visitors keep whichever interface they chose in the top-right **UI** menu, which switches instantly, stores the choice in `localStorage` under `xb-ui`, and works in both interfaces.
 - `assets/css/ui-studio.css` loads after the page CSS. Apart from the shared `.ui-switch` / `.ui-menu` control styles, every rule is scoped to `html[data-ui="studio"]`.
 - `assets/js/ui.js` injects the menu, keeps focus/keyboard behaviour accessible, and keeps `data-theme`, `data-ui`, and the `theme-color` meta in sync.
 - `site.js` only adapts two presentation details to the active skin: the visible date format and the `theme-color` meta. The content loader, freshness check, and data schema are untouched.

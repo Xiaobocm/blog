@@ -31,7 +31,7 @@
           studio: "Studio",
         };
 
-  const normalize = (value) => (OPTIONS.includes(value) ? value : "studio");
+  const normalize = (value) => (OPTIONS.includes(value) ? value : "classic");
 
   const readStored = () => {
     try {

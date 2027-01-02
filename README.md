@@ -2,7 +2,7 @@
 
 A quiet, bilingual personal site for **Jason Xi (Xiaobocm)**.
 
-- two interface skins: **Studio** by default (a clean, content-first sans-serif layout with a compact centered header, a 720px reading column, and blue accents) and **Classic** one click away (the original 650px serif column with the sea-blue particle field)
+- two interface skins: **Classic** by default (the original 650px serif column with the sea-blue particle field) and **Studio** one click away (a clean, content-first sans-serif layout with a compact centered header, a 720px reading column, and blue accents)
 - a top-right **UI** menu that switches interfaces instantly and remembers the choice
 - **Now**, **Working principles**, **Selected notes**, and **Off the clock** sections
 - `About` / `Blog` navigation with X, GitHub, SinoFlare, and RSS

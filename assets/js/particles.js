@@ -12,6 +12,7 @@
   const ctx = canvas.getContext("2d");
   if (!ctx) return;
 
+  const isStudio = () => document.documentElement.dataset.ui === "studio";
   const COLOR = "77, 145, 173";
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const mouse = { x: null, y: null, active: false };
@@ -128,7 +129,7 @@
       }
     }
 
-    if (!staticFrame && !reducedMotion) {
+    if (!staticFrame && !reducedMotion && !isStudio()) {
       frame = window.requestAnimationFrame(() => draw());
     }
   }
@@ -150,7 +151,7 @@
   });
 
   window.addEventListener("click", (event) => {
-    if (reducedMotion || particles.length >= 26) return;
+    if (reducedMotion || isStudio() || particles.length >= 26) return;
     particles.push(makeParticle(event.clientX, event.clientY));
   });
 
@@ -159,12 +160,20 @@
       window.cancelAnimationFrame(frame);
       return;
     }
-    if (!reducedMotion) {
+    if (!reducedMotion && !isStudio()) {
       window.cancelAnimationFrame(frame);
       draw();
     }
   });
 
+  window.addEventListener("xb-ui-change", (event) => {
+    const studio = Boolean(event.detail && event.detail.ui === "studio");
+    window.cancelAnimationFrame(frame);
+    canvas.hidden = studio;
+    if (!studio && !reducedMotion) draw();
+  });
+
   resize();
-  if (!reducedMotion) draw();
+  canvas.hidden = isStudio();
+  if (!reducedMotion && !isStudio()) draw();
 })();

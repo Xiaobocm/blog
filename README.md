@@ -2,10 +2,10 @@
 
 A quiet, bilingual personal site for **Jason Xi (Xiaobocm)**.
 
-- 650px serif reading column with a small portrait at the top
-- a sea-blue particle field
+- two interface skins: **Studio** by default (a clean, content-first sans-serif layout with a compact centered header, a 720px reading column, and blue accents) and **Classic** one click away (the original 650px serif column with the sea-blue particle field)
+- a top-right **UI** menu that switches interfaces instantly and remembers the choice
 - **Now**, **Working principles**, **Selected notes**, and **Off the clock** sections
-- centred `About` / `Blog` navigation with X, GitHub, SinoFlare, and RSS
+- `About` / `Blog` navigation with X, GitHub, SinoFlare, and RSS
 - English / 简体中文 switching
 - light / dark theme toggle, defaulting to the system preference
 - a GitHub contribution heatmap, snapshotted daily by a GitHub Action
@@ -140,11 +140,12 @@ python tools/bump-version.py 2026.12.01.1
 
 ## Type and colour
 
-- **English body:** Spectral, 17px on home / 12.5pt in notes.
-- **Chinese body:** system Simplified Chinese serif stack.
-- **Code and labels:** Space Mono.
-- **Light:** warm paper `#fbfaf6`, ink `#162126`, sea-blue accents.
-- **Dark:** deep sea `#0d151a`, soft text `#dfe9ed`.
+- **Classic (English body):** Spectral, 17px on home / 12.5pt in notes.
+- **Classic (Chinese body):** system Simplified Chinese serif stack.
+- **Classic code and labels:** Space Mono.
+- **Classic light:** warm paper `#fbfaf6`, ink `#162126`, sea-blue accents.
+- **Classic dark:** deep sea `#0d151a`, soft text `#dfe9ed`.
+- **Studio:** system sans stack (Segoe UI / HarmonyOS Sans SC / PingFang SC / Microsoft YaHei); code uses a system mono stack; light surface `#faf9fd`, dark surface `#121316`, links `#005cbb` in light and `#abc7ff` in dark.
 
 ## Credits
 

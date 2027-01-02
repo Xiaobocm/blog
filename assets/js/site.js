@@ -54,7 +54,14 @@
     document.querySelectorAll('meta[name="theme-color"]').forEach((meta) => meta.remove());
     const meta = document.createElement("meta");
     meta.name = "theme-color";
-    meta.content = theme === "dark" ? "#0d151a" : "#fbfaf6";
+    const studio = doc.dataset.ui === "studio";
+    meta.content = studio
+      ? theme === "dark"
+        ? "#121316"
+        : "#faf9fd"
+      : theme === "dark"
+        ? "#0d151a"
+        : "#fbfaf6";
     document.head.appendChild(meta);
   };
 
@@ -151,16 +158,20 @@
     return value || "";
   };
 
+  const isStudio = () => doc.dataset.ui === "studio";
+
   const formatDate = (iso) => {
     const [year, month, day] = String(iso).split("-");
     if (!year || !month || !day) return iso;
-    return `${Number(month)}-${Number(day)}-${year}`;
+    return isStudio()
+      ? `${year}-${month}-${day}`
+      : `${Number(month)}-${Number(day)}-${year}`;
   };
 
   const formatShortDate = (iso) => {
-    const [, month, day] = String(iso).split("-");
-    if (!month || !day) return iso;
-    return `${Number(month)}.${Number(day)}`;
+    const [year, month, day] = String(iso).split("-");
+    if (!year || !month || !day) return iso;
+    return isStudio() ? `${year}-${month}-${day}` : `${Number(month)}.${Number(day)}`;
   };
 
   const postHref = (slug, context) => {
@@ -219,6 +230,7 @@
 
       const date = document.createElement("span");
       date.className = "blog-date";
+      date.dataset.iso = post.date;
       date.textContent = formatDate(post.date);
 
       const title = document.createElement("span");
@@ -247,6 +259,7 @@
 
       const date = document.createElement("span");
       date.className = "note-date";
+      date.dataset.iso = post.date;
       date.textContent = formatShortDate(post.date);
 
       const title = document.createElement("span");
@@ -396,6 +409,16 @@
   };
 
   loadContent();
+
+  window.addEventListener("xb-ui-change", () => {
+    document.querySelectorAll(".blog-date, .note-date").forEach((date) => {
+      const iso = date.dataset.iso;
+      if (!iso) return;
+      date.textContent = date.classList.contains("blog-date")
+        ? formatDate(iso)
+        : formatShortDate(iso);
+    });
+  });
 
   /* ------------------------------------------------------------------------
      Fresh HTML

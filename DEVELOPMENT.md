@@ -14,7 +14,9 @@ The blog currently starts with fourteen notes. Everything needed to add the next
 │   ├── css/site.css                    Global type, header, home, controls
 │   ├── css/blog.css                    Blog index
 │   ├── css/post.css                    Article reader
-│   └── js/site.js                      Menu, theme, content loader, freshness
+│   ├── css/ui-studio.css               Studio interface and UI switcher styles
+│   ├── js/site.js                      Menu, theme, content loader, freshness
+│   └── js/ui.js                        Studio / Classic interface switcher
 ├── content/
 │   ├── posts.json                      Blog index data — the main interface
 │   ├── posts.schema.json               JSON Schema for editors / CI
@@ -242,6 +244,16 @@ The version bump updates `data-build` and `?v=` in every HTML file, `build.json`
 - `window.matchMedia("(prefers-color-scheme: dark)")` is the default when no explicit choice exists.
 - The language switch uses static `<a>` links, so it works without JavaScript.
 
+## Interface skins
+
+- Two interfaces share the same HTML, `site.js`, content pages, routes, and `content/posts.json`. Only the presentation changes: `html[data-ui="studio"]` selects Studio; `classic` (or no attribute) selects the original interface.
+- New visitors get Studio. The top-right **UI** menu switches instantly, stores the choice in `localStorage` under `xb-ui`, and works in both interfaces.
+- `assets/css/ui-studio.css` loads after the page CSS. Apart from the shared `.ui-switch` / `.ui-menu` control styles, every rule is scoped to `html[data-ui="studio"]`.
+- `assets/js/ui.js` injects the menu, keeps focus/keyboard behaviour accessible, and keeps `data-theme`, `data-ui`, and the `theme-color` meta in sync.
+- `site.js` only adapts two presentation details to the active skin: the visible date format and the `theme-color` meta. The content loader, freshness check, and data schema are untouched.
+- `particles.js` pauses while Studio is active and resumes when Classic is selected.
+- Without JavaScript the Classic interface is the fallback.
+
 ## Fresh HTML
 
 - GitHub Pages cannot set custom cache headers.
@@ -251,8 +263,9 @@ The version bump updates `data-build` and `?v=` in every HTML file, `build.json`
 
 ## Design rules
 
-- Keep the main prose column quiet and narrow.
-- Do not add a second font family without a reason; English body is Spectral, metadata is Space Mono.
-- Chinese body uses a system Simplified Chinese serif stack; labels use a system sans stack.
-- The particle field is decorative; it is `aria-hidden` and disabled for reduced motion.
+- Keep content quiet and readable in both skins; do not fork copy or routes for the interface.
+- Classic uses Spectral for body text and Space Mono for metadata. Studio uses a system sans stack for body, headings, metadata, and labels, and a system mono stack for code only. Do not add a font without a reason.
+- Classic uses a Simplified Chinese serif stack; Studio uses a sans stack for Chinese.
+- Studio is flat and content-first: 720px article measure, a 64px desktop header, hairline rules, plain bullets, blue links, and no decorative glows, gradients, or badge-style cards.
+- The particle field is decorative; it is `aria-hidden`, disabled for reduced motion, and paused while Studio is active.
 - All internal paths are relative so the site works at a domain root, a GitHub project subpath, or from disk.
